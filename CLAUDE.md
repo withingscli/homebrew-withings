@@ -1,12 +1,12 @@
 # homebrew-withings
 
 Homebrew tap for [withings](https://github.com/withingscli/withings).
-`Casks/withings.rb` is generated and pushed by GoReleaser on every tagged
+`Casks/wcli.rb` is generated and pushed by GoReleaser on every tagged
 release of the CLI repo.
 
 ## Rules
 
-- Never hand-edit `Casks/withings.rb`. Change the `homebrew_casks` block in
+- Never hand-edit `Casks/wcli.rb`. Change the `homebrew_casks` block in
   the CLI repo's `.goreleaser.yaml` and cut a release.
 - **No comments in code.** Do not write comments in any hand-written file in
   this repo (Ruby, YAML, shell, JSON). If something needs explaining, put it
